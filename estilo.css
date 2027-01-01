@@ -1,0 +1,19 @@
+*{box-sizing:border-box}
+:root{font:17px/1.65 system-ui,sans-serif;color:#241d33;background:#faf9fd;--ink:#140e22;--violet:#6032af;--line:#ded8e7}
+body{margin:0}a{color:var(--violet);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+header,footer{background:#fff}header{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line)}
+nav,main,footer div{max-width:1080px;margin:auto;padding:1.3rem 5%}nav,footer div{display:flex;gap:1rem;justify-content:space-between;align-items:center;flex-wrap:wrap;font-size:.9rem}
+nav a{color:var(--ink);text-decoration:none}nav a:hover,nav a[aria-current]{color:var(--violet);text-decoration:underline}
+nav a:first-child{margin-right:auto;font-weight:760;font-size:1.25rem;text-decoration:none}nav b{background:var(--violet);display:inline-grid;place-items:center;color:white;width:2rem;height:2rem;border-radius:32%;margin-right:.4rem}
+main{padding-block:clamp(2rem,6vw,5rem)}h1,h2{color:var(--ink);letter-spacing:-.04em;line-height:1.12}
+h1{font-size:clamp(2.2rem,6vw,4.3rem);margin:.35em 0}h2{margin:1.9em 0 .6em;font-size:1.55rem}
+p,ul{max-width:74ch;margin:.85em 0}li+li{margin-top:.6rem}
+.kicker{color:var(--violet);font-weight:650;font-size:.92rem}.lead{font-size:1.22rem;line-height:1.48;max-width:58ch}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:4%;align-items:center}
+figure{margin:0;border-radius:1.2rem;background:#211833;color:white;padding:clamp(1rem,3vw,2rem);font-size:.88rem}
+figcaption{color:#dfcaff;font-size:1.1rem;font-weight:600;margin-bottom:1.3rem}
+.pair{display:flex;justify-content:space-between;gap:.3rem;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.track{height:13px;border-radius:6px;background:#443857;display:flex;overflow:hidden;margin:.7rem 0}
+.actual{background:#74d9ad;width:66.67%}.future{background:rgba(210,210,210,.55);width:33.33%}.spent{background:#b997ff;width:26.67%}.sep{margin-top:1.6rem}
+.cta{display:inline-block;margin:1rem 0;padding:.7rem 1.1rem;color:white;background:var(--violet);border-radius:.7rem;font-weight:600;text-decoration:none}.cta:hover{background:#452282}
+@media(max-width:760px){.hero{display:block}figure{margin:1.8rem 0}nav a:first-child{width:100%}nav{justify-content:flex-start}nav,footer div{gap:.8rem}footer div{justify-content:flex-start}}
